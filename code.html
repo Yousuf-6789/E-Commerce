@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Hanken+Grotesk:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#041627",
+                        "outline": "#74777d",
+                        "tertiary-fixed-dim": "#c5c7c8",
+                        "on-tertiary-fixed": "#191c1d",
+                        "on-primary-fixed": "#0b1d2d",
+                        "on-secondary-fixed-variant": "#574500",
+                        "secondary-container": "#fed65b",
+                        "secondary-fixed-dim": "#e9c349",
+                        "inverse-surface": "#263142",
+                        "on-secondary-container": "#745c00",
+                        "on-tertiary-container": "#8f9192",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#d8e3fa",
+                        "surface-container-high": "#dee8ff",
+                        "outline-variant": "#c4c6cd",
+                        "inverse-primary": "#b7c8de",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#e7eeff",
+                        "surface-dim": "#cfdaf1",
+                        "tertiary-container": "#272a2b",
+                        "tertiary": "#131617",
+                        "primary-container": "#1a2b3c",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f0f3ff",
+                        "surface": "#f9f9ff",
+                        "secondary-fixed": "#ffe088",
+                        "secondary": "#735c00",
+                        "on-secondary-fixed": "#241a00",
+                        "on-surface-variant": "#44474c",
+                        "surface-bright": "#f9f9ff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#454748",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#4f6073",
+                        "primary-fixed": "#d2e4fb",
+                        "on-primary-fixed-variant": "#38485a",
+                        "background": "#f9f9ff",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#d8e3fa",
+                        "on-surface": "#111c2c",
+                        "primary-fixed-dim": "#b7c8de",
+                        "on-primary-container": "#8192a7",
+                        "inverse-on-surface": "#ebf1ff",
+                        "tertiary-fixed": "#e1e3e4",
+                        "on-background": "#111c2c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "section-gap": "80px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "40px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Libre Caslon Text"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "display-lg-mobile": ["Libre Caslon Text"],
+                        "display-lg": ["Libre Caslon Text"],
+                        "headline-sm": ["Libre Caslon Text"],
+                        "label-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9ff;
+            color: #111c2c;
+            font-family: 'Hanken Grotesk', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant/20 shadow-sm">
+<div class="max-w-[1280px] mx-auto px-margin-desktop flex justify-between items-center h-20">
+<div class="flex items-center gap-12">
+<a class="font-headline-md text-headline-md text-primary tracking-tight" href="#">Modern Artisan</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Shop</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Categories</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Our Story</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Support</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity" data-icon="search">search</button>
+<button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity" data-icon="person">person</button>
+<div class="relative group">
+<button class="material-symbols-outlined text-primary font-bold transition-transform active:scale-95" data-icon="shopping_bag">shopping_bag</button>
+<span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-secondary text-[10px] text-on-secondary font-bold">2</span>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-section-gap max-w-[1280px] mx-auto px-margin-desktop">
+<!-- Page Title -->
+<div class="mb-12">
+<h1 class="font-headline-md text-headline-md text-primary mb-2">Your Shopping Bag</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Review your selected items and prepare for checkout.</p>
+</div>
+<div class="flex flex-col lg:flex-row gap-gutter">
+<!-- Items List -->
+<div class="flex-grow space-y-6">
+<!-- Product Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/10 flex flex-col sm:flex-row gap-6 items-center">
+<div class="w-32 h-32 flex-shrink-0 bg-surface-container rounded-lg overflow-hidden">
+<img alt="Hand-blown Glass Vase" class="w-full h-full object-cover" data-alt="A high-end, hand-blown artisanal glass vase with deep blue and amber swirls. The photography is clean, set against a bright, minimalist studio background with soft natural lighting. The style is premium and professional, highlighting the texture and quality of the glass craftsmanship for a modern luxury brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa10mCC-XKGH6MyNbGoPRncz5d_cruLU1R0Qwak25s9JXpStHemZug3xFalFXXFVYQWLcMvtTdEzwBq1nj0-_xK9w1vO0Q5gx_ayg6zQV_ib-wKe9E03CAbTQFJYjJNtkhE7JqYZayZJROnxv8G6im-6_5ASaLLSEBVTvSnWY7ue7jtnpq15OveWc4aT-fxucT6xv9i6H-WYjKIZrtpOJgu86FLOo696lhPF5wbvsVj1Gd6RDIUJ61TscoEnwQBd0jR8IGYnoK60w"/>
+</div>
+<div class="flex-grow flex flex-col sm:flex-row justify-between w-full">
+<div class="mb-4 sm:mb-0">
+<h3 class="font-headline-sm text-headline-sm text-primary">Cerulean Swirl Vase</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2">Hand-blown Borosilicate Glass</p>
+<span class="font-body-md text-body-md font-bold text-primary">$185.00</span>
+</div>
+<div class="flex flex-row sm:flex-col items-center sm:items-end justify-between sm:justify-start gap-4">
+<div class="flex items-center border border-outline-variant rounded-full overflow-hidden">
+<button class="px-3 py-1 hover:bg-surface-container transition-colors material-symbols-outlined text-on-surface-variant text-sm" data-icon="remove">remove</button>
+<span class="px-4 font-label-md text-label-md text-primary">1</span>
+<button class="px-3 py-1 hover:bg-surface-container transition-colors material-symbols-outlined text-on-surface-variant text-sm" data-icon="add">add</button>
+</div>
+<button class="text-error font-label-md text-label-md hover:underline transition-all">Remove</button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/10 flex flex-col sm:flex-row gap-6 items-center">
+<div class="w-32 h-32 flex-shrink-0 bg-surface-container rounded-lg overflow-hidden">
+<img alt="Premium Cotton Shirt" class="w-full h-full object-cover" data-alt="A close-up of a premium, organic white cotton shirt featuring meticulous stitching and high-quality texture. The shirt is folded neatly on a light oak wooden surface, illuminated by warm, diffused morning sunlight. The overall aesthetic is clean, sophisticated, and focused on material integrity, fitting a high-end modern artisan boutique." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvtpuQ47wcR9K5LMzSAZqjtVZaq4hiWYlMecQDUJdDTS5-t7PoVmYKM7DQ_Vk1k3R28kaP7wM3DHPb4JbA3th7ZkacfDe5y3mkQY9rh8-FJHzVYbBqD5E1KZ_nK1DiPgQATeqLPuaI8romJb8EtoV7xn7q2dHEykc0TUEaT9GnTuUyX6nCUC8OEOAmGGhffDYL9qgGF290r5H_6bBZYQMzRbmsDw3LmYYCL1qijvkHfUDbtd5ieyAyUkwS9LXKPNx_d4TZkiKvLXc"/>
+</div>
+<div class="flex-grow flex flex-col sm:flex-row justify-between w-full">
+<div class="mb-4 sm:mb-0">
+<h3 class="font-headline-sm text-headline-sm text-primary">Artisan Weaver Shirt</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2">100% Organic Egyptian Cotton • Size M</p>
+<span class="font-body-md text-body-md font-bold text-primary">$120.00</span>
+</div>
+<div class="flex flex-row sm:flex-col items-center sm:items-end justify-between sm:justify-start gap-4">
+<div class="flex items-center border border-outline-variant rounded-full overflow-hidden">
+<button class="px-3 py-1 hover:bg-surface-container transition-colors material-symbols-outlined text-on-surface-variant text-sm" data-icon="remove">remove</button>
+<span class="px-4 font-label-md text-label-md text-primary">1</span>
+<button class="px-3 py-1 hover:bg-surface-container transition-colors material-symbols-outlined text-on-surface-variant text-sm" data-icon="add">add</button>
+</div>
+<button class="text-error font-label-md text-label-md hover:underline transition-all">Remove</button>
+</div>
+</div>
+</div>
+<!-- Empty State Hidden (Example structure) -->
+<div class="hidden flex-col items-center justify-center py-20 text-center">
+<span class="material-symbols-outlined text-outline-variant text-6xl mb-4" data-icon="shopping_cart">shopping_cart</span>
+<h2 class="font-headline-sm text-headline-sm text-primary">Your cart is empty</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">It looks like you haven't added anything yet.</p>
+<a class="bg-secondary text-on-secondary px-8 py-3 rounded-full font-label-md text-label-md hover:opacity-90 transition-opacity" href="#">Start Shopping</a>
+</div>
+</div>
+<!-- Order Summary Card -->
+<aside class="w-full lg:w-[400px]">
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10 sticky top-32 shadow-sm">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-8 border-b border-outline-variant/20 pb-4">Order Summary</h2>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant">Subtotal</span>
+<span class="font-body-md text-body-md text-primary font-bold">$305.00</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-1">
+<span class="font-body-md text-body-md text-on-surface-variant">Shipping</span>
+<span class="material-symbols-outlined text-sm text-outline cursor-help" data-icon="info">info</span>
+</div>
+<span class="font-body-md text-body-md text-primary font-bold">Calculated at checkout</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant">Estimated Tax</span>
+<span class="font-body-md text-body-md text-primary font-bold">$24.40</span>
+</div>
+</div>
+<div class="border-t border-outline-variant/20 pt-6 mb-8">
+<div class="flex justify-between items-center mb-2">
+<span class="font-headline-sm text-headline-sm text-primary">Total</span>
+<span class="font-headline-sm text-headline-sm text-primary">$329.40</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant italic">Currency in USD</p>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-full font-label-md text-label-md tracking-wider flex items-center justify-center gap-2 hover:opacity-90 transition-opacity active:scale-[0.98]">
+                        PROCEED TO CHECKOUT
+                        <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<div class="mt-8 flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed-dim" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Secure checkout guaranteed</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed-dim" data-icon="local_shipping" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Free shipping on orders over $500</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full mt-section-gap bg-primary text-on-primary">
+<div class="max-w-[1280px] mx-auto px-margin-desktop py-section-gap flex flex-col md:flex-row justify-between items-center gap-gutter">
+<div class="mb-8 md:mb-0">
+<span class="font-headline-sm text-headline-sm text-secondary-fixed">Modern Artisan</span>
+<p class="mt-4 font-body-md text-body-md text-tertiary-fixed-dim max-w-sm">© 2024 Modern Artisan. Crafted with quality and integrity. Join our journey toward sustainable luxury.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-label-md text-label-md text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a>
+<a class="font-label-md text-label-md text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors" href="#">Shipping &amp; Returns</a>
+<a class="font-label-md text-label-md text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors" href="#">Contact Us</a>
+</div>
+<div class="flex gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full border border-tertiary-fixed-dim text-tertiary-fixed-dim hover:border-secondary-fixed hover:text-secondary-fixed transition-all">
+<span class="material-symbols-outlined text-base" data-icon="public">public</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full border border-tertiary-fixed-dim text-tertiary-fixed-dim hover:border-secondary-fixed hover:text-secondary-fixed transition-all">
+<span class="material-symbols-outlined text-base" data-icon="mail">mail</span>
+</button>
+</div>
+</div>
+</footer>
+</body></html>
